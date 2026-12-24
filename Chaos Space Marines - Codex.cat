@@ -926,18 +926,7 @@ D6 Result
          <profiles></profiles>
          <rules></rules>
          <infoLinks></infoLinks>
-         <modifiers>
-            <modifier type="set" field="hidden" value="true">
-               <repeats></repeats>
-               <conditions></conditions>
-               <conditionGroups>
-                  <conditionGroup type="or">
-                     <conditions></conditions>
-                     <conditionGroups></conditionGroups>
-                  </conditionGroup>
-               </conditionGroups>
-            </modifier>
-         </modifiers>
+         <modifiers></modifiers>
          <constraints>
             <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="maxInForce" type="max"></constraint>
             <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f31d-5c5c-b07f-de8f" type="min"></constraint>
