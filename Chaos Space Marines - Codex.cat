@@ -2781,7 +2781,7 @@ D6 Result
                <repeats></repeats>
                <conditions></conditions>
                <conditionGroups>
-                  <conditionGroup type="or">
+                  <conditionGroup type="and">
                      <conditions>
                         <condition field="selections" scope="ancestor" value="0.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="98f7-97a3-da5c-70c6" type="instanceOf"></condition>
                         <condition field="selections" scope="ancestor" value="0.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="79c4-9139-168e-477b" type="instanceOf"></condition>
