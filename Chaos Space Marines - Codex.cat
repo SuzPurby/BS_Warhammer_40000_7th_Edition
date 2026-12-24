@@ -123,6 +123,7 @@
   <forceEntries>
       <forceEntry id="4c52-0890-d16d-6e5a" name="CSM Alpha Legion Insurgency Force" hidden="false">
          <categoryLinks>
+            <categoryLink id="4c52-0890-d16d-6e5a-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="4c52-0890-d16d-6e5a-bf93-7277-bf48-16f7" targetId="bf93-7277-bf48-16f7" name="Core" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -190,6 +191,7 @@
       </forceEntry>
       <forceEntry id="1d17-fd64-f8e0-7079" name="CSM Black Crusade Detachment" hidden="false">
          <categoryLinks>
+            <categoryLink id="1d17-fd64-f8e0-7079-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="1d17-fd64-f8e0-7079-bf93-7277-bf48-16f7" targetId="bf93-7277-bf48-16f7" name="Core" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -257,6 +259,7 @@
       </forceEntry>
       <forceEntry id="79c4-9139-168e-477b" name="CSM Black Legion Speartip" hidden="false">
          <categoryLinks>
+            <categoryLink id="79c4-9139-168e-477b-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="79c4-9139-168e-477b-bf93-7277-bf48-16f7" targetId="bf93-7277-bf48-16f7" name="Core" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -330,6 +333,7 @@
       </forceEntry>
       <forceEntry id="95e9-6b00-1833-6295" name="CSM Death Guard Vectorium" hidden="false">
          <categoryLinks>
+            <categoryLink id="95e9-6b00-1833-6295-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="95e9-6b00-1833-6295-bf93-7277-bf48-16f7" targetId="bf93-7277-bf48-16f7" name="Core" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -397,6 +401,7 @@
       </forceEntry>
       <forceEntry id="26ef-a754-afba-f8f7" name="CSM Emperor's Children Rapture Battalion" hidden="false">
          <categoryLinks>
+            <categoryLink id="26ef-a754-afba-f8f7-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="26ef-a754-afba-f8f7-bf93-7277-bf48-16f7" targetId="bf93-7277-bf48-16f7" name="Core" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -458,6 +463,7 @@ D6 Result
       </forceEntry>
       <forceEntry id="d821-4661-09f9-5519" name="CSM Iron Warriors Grand Company" hidden="false">
          <categoryLinks>
+            <categoryLink id="d821-4661-09f9-5519-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="d821-4661-09f9-5519-bf93-7277-bf48-16f7" targetId="bf93-7277-bf48-16f7" name="Core" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -531,6 +537,7 @@ D6 Result
       </forceEntry>
       <forceEntry id="6996-64fe-c699-38f2" name="CSM Legionnaire Warband" hidden="false">
          <categoryLinks>
+            <categoryLink id="6996-64fe-c699-38f2-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="6996-64fe-c699-38f2-70e2-0ebc-4a43-05e4" targetId="70e2-0ebc-4a43-05e4" name="No Force Org Slot" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -590,6 +597,7 @@ D6 Result
       </forceEntry>
       <forceEntry id="a5ae-87d3-1cd7-5f97" name="CSM Night Lords Murder Talon" hidden="false">
          <categoryLinks>
+            <categoryLink id="a5ae-87d3-1cd7-5f97-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="a5ae-87d3-1cd7-5f97-bf93-7277-bf48-16f7" targetId="bf93-7277-bf48-16f7" name="Core" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -650,6 +658,7 @@ D6 Result
       </forceEntry>
       <forceEntry id="f68f-89dc-76d2-7e00" name="CSM The Purge" hidden="false">
          <categoryLinks>
+            <categoryLink id="f68f-89dc-76d2-7e00-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="f68f-89dc-76d2-7e00-a79a-af02-4ad0-f99e" targetId="a79a-af02-4ad0-f99e" name="No Force Org Slot" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -749,6 +758,7 @@ D6 Result
       </forceEntry>
       <forceEntry id="98f7-97a3-da5c-70c6" name="CSM Thousand Sons Grand Coven" hidden="false">
          <categoryLinks>
+            <categoryLink id="98f7-97a3-da5c-70c6-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="98f7-97a3-da5c-70c6-bf93-7277-bf48-16f7" targetId="bf93-7277-bf48-16f7" name="Core" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -802,6 +812,7 @@ D6 Result
       </forceEntry>
       <forceEntry id="6cf2-f751-e19f-f386" name="CSM Word Bearers Grand Host" hidden="false">
          <categoryLinks>
+            <categoryLink id="6cf2-f751-e19f-f386-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="6cf2-f751-e19f-f386-bf93-7277-bf48-16f7" targetId="bf93-7277-bf48-16f7" name="Core" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -869,6 +880,7 @@ D6 Result
       </forceEntry>
       <forceEntry id="1d27-88dc-b936-fb22" name="CSM World Eaters Butcherhorde" hidden="false">
          <categoryLinks>
+            <categoryLink id="1d27-88dc-b936-fb22-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" name="No Force Org Slot" hidden="false"></categoryLink>
             <categoryLink id="1d27-88dc-b936-fb22-bf93-7277-bf48-16f7" targetId="bf93-7277-bf48-16f7" name="Core" hidden="false">
                <profiles></profiles>
                <rules></rules>
@@ -923,21 +935,11 @@ D6 Result
   </forceEntries>
   <selectionEntries>
       <selectionEntry id="3203-e3d9-6d38-9131" name="Force Options (Supplement options here)" hidden="false" collective="false" type="upgrade">
+         <categoryLinks><categoryLink id="3203-e3d9-6d38-9131-ff36a6f3-19bf-4f48-8956-adacfd28fe74" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" primary="true"></categoryLink></categoryLinks>
          <profiles></profiles>
          <rules></rules>
          <infoLinks></infoLinks>
-         <modifiers>
-            <modifier type="set" field="hidden" value="true">
-               <repeats></repeats>
-               <conditions></conditions>
-               <conditionGroups>
-                  <conditionGroup type="or">
-                     <conditions></conditions>
-                     <conditionGroups></conditionGroups>
-                  </conditionGroup>
-               </conditionGroups>
-            </modifier>
-         </modifiers>
+         <modifiers></modifiers>
          <constraints>
             <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="maxInForce" type="max"></constraint>
             <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f31d-5c5c-b07f-de8f" type="min"></constraint>
